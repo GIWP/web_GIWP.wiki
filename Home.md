@@ -24,7 +24,7 @@
 
 ## 建议组成
 
-imag1
+![imag1](https://raw.githubusercontent.com/GIWP/web_GIWP/master/wiki_source/imag1.png)
 
 ## 执行总结
 
@@ -157,7 +157,7 @@ imag1
 
 1. #### 组织架构
 
-    imag2
+    ![imag2](https://raw.githubusercontent.com/GIWP/web_GIWP/master/wiki_source/imag2.png)
 
 2. #### 项目成员  
 
@@ -210,11 +210,11 @@ imag1
 ### 模块介绍：
 
 &emsp;&emsp;本系统将分为六个功能模块，其中有2个大模块，4个小模块，分别为：医生登录模块、家庭登录模块、医生信息模块、医生工作模块、家庭信息模块、家庭预约模块。各模块工作流程如下:  
-&emsp;&emsp;家庭登录模块及家庭预约模块:imag3  
-&emsp;&emsp;医生登录模块: imag4  
-&emsp;&emsp;家庭信息模块: imag5  
-&emsp;&emsp;医生信息模块: imag6  
-&emsp;&emsp;医生工作模块: imag7  
+&emsp;&emsp;家庭登录模块及家庭预约模块:![imag3](https://raw.githubusercontent.com/GIWP/web_GIWP/master/wiki_source/imag3.png)  
+&emsp;&emsp;医生登录模块: ![imag4](https://raw.githubusercontent.com/GIWP/web_GIWP/master/wiki_source/imag4.png)  
+&emsp;&emsp;家庭信息模块: ![imag5](https://raw.githubusercontent.com/GIWP/web_GIWP/master/wiki_source/imag5.png) 
+&emsp;&emsp;医生信息模块: ![imag6](https://raw.githubusercontent.com/GIWP/web_GIWP/master/wiki_source/imag6.png) 
+&emsp;&emsp;医生工作模块: ![imag7](https://raw.githubusercontent.com/GIWP/web_GIWP/master/wiki_source/imag7.png) 
 
 ## 总结
 
