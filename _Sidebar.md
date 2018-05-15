@@ -1,6 +1,6 @@
 ## 项目建议书
 * [介绍](https://github.com/GIWP/web_GIWP/wiki/执行总结/1引言)
-* [项目背景](https://github.com/GIWP/web_GIWP/wiki/执行总结/5总结)
+* [项目背景](https://github.com/GIWP/web_GIWP/wiki/执行总结/5%E6%80%BB%E7%BB%93)
 * [建议组成](https://github.com/GIWP/web_GIWP/wiki)
 * [执行总结](https://github.com/GIWP/web_GIWP/wiki)
 * [需求陈述](https://github.com/GIWP/web_GIWP/wiki)
