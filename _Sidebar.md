@@ -12,4 +12,5 @@
 ## 需求规格说明书
 * [软件概要](https://github.com/GIWP/web_GIWP/wiki/需求规格说明书#2软件概要)
 * [需求分析](https://github.com/GIWP/web_GIWP/wiki/需求规格说明书#4需求分析)
+* [故障处理需求](https://github.com/GIWP/web_GIWP/wiki/需求规格说明书#5故障处理需求)
 * [其他需求](https://github.com/GIWP/web_GIWP/wiki/需求规格说明书#7其他需求)
