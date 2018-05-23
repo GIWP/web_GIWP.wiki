@@ -9,5 +9,5 @@
 * [组织信息](https://github.com/GIWP/web_GIWP/wiki/项目建议书#组织信息)
 * [建议书](https://github.com/GIWP/web_GIWP/wiki/项目建议书#建议书)
 * [总结](https://github.com/GIWP/web_GIWP/wiki/项目建议书#总结)
-##需求规格说明书
-*[]
+## 需求规格说明书
+* [软件概要](https:https://github.com/GIWP/web_GIWP/wiki/需求规格说明书#2软件概要)
