@@ -19,4 +19,4 @@
 * [其他需求](https://github.com/GIWP/web_GIWP/wiki/需求规格说明书#7其他需求)
 ## Web应用建模
 * [功能需求建模](https://github.com/GIWP/web_GIWP/wiki/Web应用建模#1功能需求建模 )
-* [内容建模](https://github.com/GIWP/web_GIWP/wiki/Web%E5%BA%94%E7%94%A8%E5%BB%BA%E6%A8%A1#2%E5%86%85%E5%AE%B9%E5%BB%BA%E6%A8%A1)
+* [内容建模](https://github.com/GIWP/web_GIWP/wiki/Web应用建模#2内容建模 )
