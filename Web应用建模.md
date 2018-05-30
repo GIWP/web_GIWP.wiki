@@ -4,14 +4,14 @@
 ![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/private_doctor.jpg)
 ### 1.2 活动图
 #### 1.2.1 医生端
-登记个人信息：
-
-处理家庭预约请求：
-
-查看家庭地图位置：
-
-写医嘱：
-
+登记个人信息：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/self_info.jpg)
+处理家庭预约请求：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/deal_request.jpg)
+查看家庭地图位置：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/map.jpg)
+写医嘱：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/doctor_advice.jpg)
 #### 1.2.2 家庭端 
 登记家庭信息：
 
