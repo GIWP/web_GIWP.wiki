@@ -13,20 +13,20 @@
 写医嘱：\
 ![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/doctor_advice.jpg)
 #### 1.2.2 家庭端 
-登记家庭信息：
-
-搜索热度词条排行：
-
-搜索症状选择医生：
-
-查看医嘱：
-
-预约医生：
-
-查看预约结果：
-
-评价医生：
-
+登记家庭信息：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/family_info.jpg)
+搜索热度词条排行：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/hot_search.jpg)
+搜索症状选择医生：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/choose_doctor.jpg)
+查看医嘱：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/read_advice.jpg)
+预约医生：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/appointment.jpg)
+查看预约结果：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/appointment_result.jpg)
+评价医生：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/evaluate_doctor.jpg)
 ## 2内容建模
 ### 2.1静态建模
 ### 2.2动态建模
