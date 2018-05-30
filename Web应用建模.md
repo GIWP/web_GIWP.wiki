@@ -29,4 +29,5 @@
 ![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/evaluate_doctor.jpg)
 ## 2内容建模
 ### 2.1静态建模
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/Content Diagram.jpg)
 ### 2.2动态建模
