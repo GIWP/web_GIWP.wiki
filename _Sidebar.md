@@ -20,3 +20,5 @@
 ## Web应用建模
 * [功能需求建模](https://github.com/GIWP/web_GIWP/wiki/Web应用建模#1功能需求建模 )
 * [内容建模](https://github.com/GIWP/web_GIWP/wiki/Web应用建模#2内容建模 )
+* [超文本建模](https://github.com/GIWP/web_GIWP/wiki/Web应用建模#3超文本建模 )
+* [适应性建模](https://github.com/GIWP/web_GIWP/wiki/Web应用建模#4适应性建模 )
