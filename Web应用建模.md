@@ -30,8 +30,8 @@
 ## 2内容建模
 ### 2.1静态建模
 ![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/Content%20Diagram.jpg)
-![状态图](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/statediagram.jpg)
 ### 2.2动态建模
+![状态图](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/statediagram.jpg)
 ## 3超文本建模
 ### 3.1静态建模
 ![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/jingtai.jpg)
