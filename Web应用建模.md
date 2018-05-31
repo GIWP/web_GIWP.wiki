@@ -32,3 +32,6 @@
 ![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/Content%20Diagram.jpg)
 ![状态图](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/statediagram.jpg)
 ### 2.2动态建模
+## 4适应性建模
+### 4.1展示模型
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/presentationModel.png)
