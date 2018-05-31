@@ -38,5 +38,7 @@
 ### 3.2动态建模
 ![](https://github.com/zcyzuibang/web_GIWP/blob/master/wiki_source/hytertext_dynamic.jpg)
 ## 4适应性建模
-### 4.1页面的适应性模型
+### 4.1页面的适应性建模
 ![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/Presentation%20Diagram1.jpg)
+### 4.2索引的适应性建模
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/index_adaptivity_model.jpg)
