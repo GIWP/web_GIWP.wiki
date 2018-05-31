@@ -36,4 +36,7 @@
 ### 3.1静态建模
 ![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/jingtai.jpg)
 ### 3.2动态建模
-![](https://github.com/zcyzuibang/web_GIWP/blob/master/wiki_source/hytertext_dynamic.jpg)e/presentationModel.png)
+![](https://github.com/zcyzuibang/web_GIWP/blob/master/wiki_source/hytertext_dynamic.jpg)
+## 4适应性建模
+### 4.1页面的适应性模型
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/Presentation%20Diagram1.jpg)
