@@ -34,5 +34,6 @@
 ### 2.2动态建模
 ## 3超文本建模
 ### 3.1静态建模
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/jingtai.jpg)
 ### 3.2动态建模
 ![](https://github.com/zcyzuibang/web_GIWP/blob/master/wiki_source/hytertext_dynamic.jpg)e/presentationModel.png)
