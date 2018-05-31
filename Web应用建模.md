@@ -40,5 +40,5 @@
 ## 4适应性建模
 ### 4.1页面的适应性建模
 ![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/Presentation%20Diagram1.jpg)
-### 4.2索引的适应性建模
+### 4.2超文本模型中索引的动态适应建模
 ![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/index_adaptivity_model.jpg)
