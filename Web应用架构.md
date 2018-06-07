@@ -16,5 +16,5 @@ V 代表视图（View），即业务逻辑层。
 
 架构图：
 
-![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/SA.png)
+![](https://github.com/GIWP/web_GIWP/blob/5c5e4e081342d83ab8ebbe30d59ce5500fb4522f/wiki_source/SA.png)
 
