@@ -14,7 +14,7 @@ V 代表视图（View），即业务逻辑层。
 
 数据存取层处理与数据相关的事务，连接数据库。记录账号信息，用户资料等数据。
 
-结构图：
+架构图：
 
 ![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/SA.png)
 
