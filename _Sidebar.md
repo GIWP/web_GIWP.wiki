@@ -22,7 +22,9 @@
 * [内容建模](https://github.com/GIWP/web_GIWP/wiki/Web应用建模#2内容建模 )
 * [超文本建模](https://github.com/GIWP/web_GIWP/wiki/Web应用建模#3超文本建模 )
 * [适应性建模](https://github.com/GIWP/web_GIWP/wiki/Web应用建模#4适应性建模 )
-## Web应该架构
+## Web应用架构
+* [介绍](https://github.com/GIWP/web_GIWP/wiki/Web应用架构#1介绍)
+* [架构图](https://github.com/GIWP/web_GIWP/wiki/Web应用架构#2架构图 )
 ## web应用设计
 * [交互设计](https://github.com/GIWP/web_GIWP/wiki/Web应用设计#1交互设计)
 * [功能设计](https://github.com/GIWP/web_GIWP/wiki/Web应用设计#4功能设计)
