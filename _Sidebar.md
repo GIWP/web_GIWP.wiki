@@ -24,3 +24,4 @@
 * [适应性建模](https://github.com/GIWP/web_GIWP/wiki/Web应用建模#4适应性建模 )
 ## web应用设计
 * [交互设计](https://github.com/GIWP/web_GIWP/wiki/Web应用设计#1交互设计)
+* [功能设计](https://github.com/GIWP/web_GIWP/wiki/Web应用设计#4功能设计)
