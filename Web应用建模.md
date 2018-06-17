@@ -41,6 +41,6 @@
 ### 4.1内容模型的动态适应建模
 ![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/liuchengtu_dongtaishiying.jpg)
 ### 4.2超文本模型的动态适应建模
-![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/index_adaptivity_model.jpg)
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/index_adaptivity_model1.jpg)
 ### 4.3页面的适应性建模
 ![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/Presentation%20Diagram1.jpg)
