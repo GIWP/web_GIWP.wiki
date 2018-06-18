@@ -1,7 +1,7 @@
 # Web应用建模
 ## 1 功能需求建模
 ### 1.1 用例图
-![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/private_doctor.jpg)
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/changed_private_doctor.jpg)
 ### 1.2 活动图
 #### 1.2.1 医生端
 登记个人信息：\
