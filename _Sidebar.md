@@ -42,7 +42,7 @@
 * [软件问题与总结](https://github.com/GIWP/web_GIWP/wiki/软件测试#3软件问题与总结)
 * [建议](https://github.com/GIWP/web_GIWP/wiki/软件测试#4建议)
 ## 运行与维护
-* [网页应用运行和维护的挑战](https://github.com/GIWP/web_GIWP/wiki/运行与维护#1网页应用运行和维护的挑战)
+* [万维网应用运行和维护的挑战](https://github.com/GIWP/web_GIWP/wiki/运行与维护#1万维网应用运行和维护的挑战)
 * [推广营销](https://github.com/GIWP/web_GIWP/wiki/运行与维护#2推广营销)
 * [内容维护](https://github.com/GIWP/web_GIWP/wiki/运行与维护#3内容维护)
-* [网页使用挖掘](https://github.com/GIWP/web_GIWP/wiki/运行与维护#4网页使用挖掘)
+* [万维网使用挖掘](https://github.com/GIWP/web_GIWP/wiki/运行与维护#4万维网使用挖掘)
