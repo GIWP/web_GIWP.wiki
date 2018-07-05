@@ -41,3 +41,8 @@
 * [测试项目](https://github.com/GIWP/web_GIWP/wiki/软件测试#2测试项目)
 * [软件问题与总结](https://github.com/GIWP/web_GIWP/wiki/软件测试#3软件问题与总结)
 * [建议](https://github.com/GIWP/web_GIWP/wiki/软件测试#4建议)
+## 运行与维护
+* [Web应用运行和维护的挑战](https://github.com/GIWP/web_GIWP/wiki/运行与维护#1Web应用运行和维护的挑战)
+* [推广营销](https://github.com/GIWP/web_GIWP/wiki/运行与维护#2推广营销)
+* [内容维护](https://github.com/GIWP/web_GIWP/wiki/运行与维护#3内容维护)
+* [Web使用挖掘](https://github.com/GIWP/web_GIWP/wiki/运行与维护#4Web使用挖掘)
