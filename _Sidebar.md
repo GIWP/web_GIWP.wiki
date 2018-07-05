@@ -45,4 +45,4 @@
 * [Web应用运行和维护的挑战](https://github.com/GIWP/web_GIWP/wiki/运行与维护#1Web应用运行和维护的挑战)
 * [推广营销](https://github.com/GIWP/web_GIWP/wiki/运行与维护#2推广营销)
 * [内容维护](https://github.com/GIWP/web_GIWP/wiki/运行与维护#3内容维护)
-* [Web使用挖掘](https://github.com/GIWP/web_GIWP/wiki/私人医生系统的运行和维护#4Web使用挖掘)
+* [Web使用挖掘](https://github.com/GIWP/web_GIWP/wiki/运行与维护##4Web使用挖掘)
