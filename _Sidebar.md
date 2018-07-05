@@ -36,3 +36,8 @@
 * [注册](https://htmlpreview.github.io/?https://github.com/GIWP/web_GIWP/blob/master/web%E5%AE%9E%E7%8E%B0/register.html)
 * [病人主页](https://htmlpreview.github.io/?https://github.com/GIWP/web_GIWP/blob/master/web%E5%AE%9E%E7%8E%B0/patient.html)
 * [医生主页](https://htmlpreview.github.io/?https://github.com/GIWP/web_GIWP/blob/master/web%E5%AE%9E%E7%8E%B0/personalhost.html)
+## 软件测试
+* [引言](https://github.com/GIWP/web_GIWP/wiki/软件测试#1引言)
+* [测试项目](https://github.com/GIWP/web_GIWP/wiki/软件测试#2测试项目)
+* [软件问题与总结](https://github.com/GIWP/web_GIWP/wiki/软件测试#3软件问题与总结)
+* [建议](https://github.com/GIWP/web_GIWP/wiki/软件测试#4建议)
