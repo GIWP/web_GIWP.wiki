@@ -48,4 +48,4 @@
 * [万维网使用挖掘](https://github.com/GIWP/web_GIWP/wiki/运行与维护#4万维网使用挖掘)
 ## Web应用的安全性
 * [为web应用添加安全性防护策略](https://github.com/GIWP/web_GIWP/wiki/Web应用的安全性#1为web应用添加安全性防护策略)
-* [XSS SQL注入测试用例](https://github.com/GIWP/web_GIWP/wiki/Web应用的安全性#2XSS SQL注入测试用例)
+* [XSS SQL注入测试用例](https://github.com/GIWP/web_GIWP/wiki/Web应用的安全性#2XSS&nbspSQL注入测试用例)
