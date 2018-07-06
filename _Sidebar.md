@@ -47,6 +47,5 @@
 * [内容维护](https://github.com/GIWP/web_GIWP/wiki/运行与维护#3内容维护)
 * [万维网使用挖掘](https://github.com/GIWP/web_GIWP/wiki/运行与维护#4万维网使用挖掘)
 ## Web应用的安全性
-* [为web应用添加安全性防护策略]
-(https://github.com/GIWP/web_GIWP/wiki/Web%E5%BA%94%E7%94%A8%E7%9A%84%E5%AE%89%E5%85%A8%E6%80%A7#1-%E4%B8%BAweb%E5%BA%94%E7%94%A8%E6%B7%BB%E5%8A%A0%E5%AE%89%E5%85%A8%E6%80%A7%E9%98%B2%E6%8A%A4%E7%AD%96%E7%95%A5)
+* [为web应用添加安全性防护策略](https://github.com/GIWP/web_GIWP/wiki/Web%E5%BA%94%E7%94%A8%E7%9A%84%E5%AE%89%E5%85%A8%E6%80%A7#1-%E4%B8%BAweb%E5%BA%94%E7%94%A8%E6%B7%BB%E5%8A%A0%E5%AE%89%E5%85%A8%E6%80%A7%E9%98%B2%E6%8A%A4%E7%AD%96%E7%95%A5)
 * [XSS SQL注入测试用例](https://github.com/GIWP/web_GIWP/wiki/Web%E5%BA%94%E7%94%A8%E7%9A%84%E5%AE%89%E5%85%A8%E6%80%A7#2-xss%E5%92%8Csql%E6%B3%A8%E5%85%A5%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B)
