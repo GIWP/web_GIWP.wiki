@@ -3,5 +3,5 @@
 ## [Task4#Web应用建模](https://github.com/GIWP/web_GIWP/wiki/Web%E5%BA%94%E7%94%A8%E5%BB%BA%E6%A8%A1)
 ## [Task5#Web应用架构](https://github.com/GIWP/web_GIWP/wiki/Web%E5%BA%94%E7%94%A8%E6%9E%B6%E6%9E%84)
 ## [Task6#web应用设计](https://github.com/GIWP/web_GIWP/wiki/web%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1)
-## [Task10#私人医生系统测试](https://github.com/GIWP/web_GIWP/wiki/软件测试)
+## [Task8#私人医生系统测试](https://github.com/GIWP/web_GIWP/wiki/软件测试)
 ## [Task11#运行与维护](https://github.com/GIWP/web_GIWP/wiki/运行与维护)
