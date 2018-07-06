@@ -14,19 +14,21 @@
 所有的数据库操作都有操作日志，包括打开某个数据库、进行的所有操作都记录在案已备参阅。
 ## 2 XSS SQL注入测试用例
 ### 2.1 xss注入测试
-对Stored XSS测试时，对所有表单提交页面进行xss注入，注入的脚本未运行。
-在注册界面注入脚本，注册无异常：
-
-在登陆界面注入脚本，登陆无异常，可成功登陆：
-
-在病人主页界面搜索框注入脚本，搜索无异常：
-
-医生编辑医嘱时注入脚本，提交无异常：
-
-医生修改个人信息时注入脚本，提交无异常：
-
-病人编辑个人信息时注入脚本，提交无异常：
-
+对Stored XSS测试时，对所有表单提交页面进行xss注入，注入的脚本未运行：\
+在注册界面注入脚本，注册无异常：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/tzhregister.JPG)
+在登陆界面注入脚本，登陆无异常，可成功登陆：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/tzhlogin.JPG)
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/tzhhome.JPG)
+在病人主页界面搜索框注入脚本，搜索无异常：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/search.JPG)
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/search%20(2).JPG)
+医生编辑医嘱时注入脚本，提交无异常：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/advice.JPG)
+医生修改个人信息时注入脚本，提交无异常：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/editdoctor.JPG)
+病人编辑个人信息时注入脚本，提交无异常：\
+![](https://github.com/GIWP/web_GIWP/blob/master/wiki_source/deit.JPG)\
 对Dom-Base XSS测试时，由于客户端脚本并不依赖于url参数等，未出现错误。
 ### 2.2 sql注入测试
 在项目中，对数据库的操作并不通过sql语句来完成，因此客户端的输入不会导致以外的数据库操作。
