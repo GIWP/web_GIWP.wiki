@@ -1,6 +1,6 @@
 ## 对陈干组代码审查如下：
 在陈干组中前端采用的是js+html+css的方式，以如下的代码为例来看：
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+`<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=GB18030">
@@ -39,4 +39,4 @@ var i = 4;
 clock();
 </script>
 </body>
-</html>
+</html>`
